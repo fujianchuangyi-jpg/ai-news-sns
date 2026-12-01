@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-01 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-01　生成 12/01 09:06</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">規制</span>
+      <span class="tag">数字型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003577/" target="_blank" rel="noopener">Anthropic、次期モデル学習を6週間以上延期</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">能力向上チームの責任者を含む100人超を、安全対策側へ。
+AnthropicのアモデイCEOは次期モデルの事前学習の開始を少なくとも6週間延期し、2027年1月とした。事故対応ではなく自主的措置だという。
+#AI #Anthropic
+（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 219 / 280（見た目 132字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E8%83%BD%E5%8A%9B%E5%90%91%E4%B8%8A%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E8%B2%AC%E4%BB%BB%E8%80%85%E3%82%92%E5%90%AB%E3%82%80100%E4%BA%BA%E8%B6%85%E3%82%92%E3%80%81%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E5%81%B4%E3%81%B8%E3%80%82%0AAnthropic%E3%81%AE%E3%82%A2%E3%83%A2%E3%83%87%E3%82%A4CEO%E3%81%AF%E6%AC%A1%E6%9C%9F%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BA%8B%E5%89%8D%E5%AD%A6%E7%BF%92%E3%81%AE%E9%96%8B%E5%A7%8B%E3%82%92%E5%B0%91%E3%81%AA%E3%81%8F%E3%81%A8%E3%82%826%E9%80%B1%E9%96%93%E5%BB%B6%E6%9C%9F%E3%81%97%E3%80%812027%E5%B9%B41%E6%9C%88%E3%81%A8%E3%81%97%E3%81%9F%E3%80%82%E4%BA%8B%E6%95%85%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E8%87%AA%E4%B8%BB%E7%9A%84%E6%8E%AA%E7%BD%AE%E3%81%A0%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%0A%23AI%20%23Anthropic%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">規制</span>
+      <span class="tag">対比型</span>
+      <span class="tag">OpenAI</span>
+    </div>
+    <div class="headline">
+      <a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">OpenAI、超知能の能力に上限設定を提言</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: People must remain in control of the future</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">AIを作り続ける会社が、AIの賢さに上限を提案。
+OpenAIは超知能が人間よりどこまで賢くなるかに、見直し可能な上限を設けるべきと主張。共通指標にパープレキシティを挙げ、9月に最強モデルの訓練と評価を一時停止したと明かした。
+#AI #OpenAI
+（出典: OpenAI）</pre>
+    <div class="count ">
+      重み 243 / 280（見た目 135字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］9月 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］パープレキシティ — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=AI%E3%82%92%E4%BD%9C%E3%82%8A%E7%B6%9A%E3%81%91%E3%82%8B%E4%BC%9A%E7%A4%BE%E3%81%8C%E3%80%81AI%E3%81%AE%E8%B3%A2%E3%81%95%E3%81%AB%E4%B8%8A%E9%99%90%E3%82%92%E6%8F%90%E6%A1%88%E3%80%82%0AOpenAI%E3%81%AF%E8%B6%85%E7%9F%A5%E8%83%BD%E3%81%8C%E4%BA%BA%E9%96%93%E3%82%88%E3%82%8A%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E8%B3%A2%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%8B%E3%81%AB%E3%80%81%E8%A6%8B%E7%9B%B4%E3%81%97%E5%8F%AF%E8%83%BD%E3%81%AA%E4%B8%8A%E9%99%90%E3%82%92%E8%A8%AD%E3%81%91%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%A8%E4%B8%BB%E5%BC%B5%E3%80%82%E5%85%B1%E9%80%9A%E6%8C%87%E6%A8%99%E3%81%AB%E3%83%91%E3%83%BC%E3%83%97%E3%83%AC%E3%82%AD%E3%82%B7%E3%83%86%E3%82%A3%E3%82%92%E6%8C%99%E3%81%92%E3%80%819%E6%9C%88%E3%81%AB%E6%9C%80%E5%BC%B7%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E8%A8%93%E7%B7%B4%E3%81%A8%E8%A9%95%E4%BE%A1%E3%82%92%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%97%E3%81%9F%E3%81%A8%E6%98%8E%E3%81%8B%E3%81%97%E3%81%9F%E3%80%82%0A%23AI%20%23OpenAI%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20OpenAI%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">物語型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" target="_blank" rel="noopener">OpenAI新モデル、謎の画家を20分で特定</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">1808年、五大湖の風景を描いたスケッチ帳。作者は不明だった。
+ChatGPT 6.2 Astraは20分で、仏貴族ド・シャボ子爵を割り出した。手がかりは2014年の博士論文の脚注。歴史家が本人の日記で裏付けた。
+#生成AI #OpenAI
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 221 / 280（見た目 134字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］3日 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］スケッチ — この語が本文に見つかりません</div>
+        <div>［固有名詞］フランス — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=1808%E5%B9%B4%E3%80%81%E4%BA%94%E5%A4%A7%E6%B9%96%E3%81%AE%E9%A2%A8%E6%99%AF%E3%82%92%E6%8F%8F%E3%81%84%E3%81%9F%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E5%B8%B3%E3%80%82%E4%BD%9C%E8%80%85%E3%81%AF%E4%B8%8D%E6%98%8E%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82%0AChatGPT%206.2%20Astra%E3%81%AF20%E5%88%86%E3%81%A7%E3%80%81%E4%BB%8F%E8%B2%B4%E6%97%8F%E3%83%89%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%9C%E5%AD%90%E7%88%B5%E3%82%92%E5%89%B2%E3%82%8A%E5%87%BA%E3%81%97%E3%81%9F%E3%80%82%E6%89%8B%E3%81%8C%E3%81%8B%E3%82%8A%E3%81%AF2014%E5%B9%B4%E3%81%AE%E5%8D%9A%E5%A3%AB%E8%AB%96%E6%96%87%E3%81%AE%E8%84%9A%E6%B3%A8%E3%80%82%E6%AD%B4%E5%8F%B2%E5%AE%B6%E3%81%8C%E6%9C%AC%E4%BA%BA%E3%81%AE%E6%97%A5%E8%A8%98%E3%81%A7%E8%A3%8F%E4%BB%98%E3%81%91%E3%81%9F%E3%80%82%0A%23%E7%94%9F%E6%88%90AI%20%23OpenAI%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">ツール</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash、LLM検索コストを98%削減</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: DoorDash reduced LLM search costs by 98% without losing accuracy</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">検索ONで、AIは指示を守らなくなる？
+DoorDashの検証で、Claude Sonnet 4の検索付き回答は「答えだけ」の指示に78.1%で違反。推論と検索を分けるDSGで、精度を保ち検索コストを98%超削減。
+#AI #Claude
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 209 / 280（見た目 134字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］キャッシュ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E6%A4%9C%E7%B4%A2ON%E3%81%A7%E3%80%81AI%E3%81%AF%E6%8C%87%E7%A4%BA%E3%82%92%E5%AE%88%E3%82%89%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B%EF%BC%9F%0ADoorDash%E3%81%AE%E6%A4%9C%E8%A8%BC%E3%81%A7%E3%80%81Claude%20Sonnet%204%E3%81%AE%E6%A4%9C%E7%B4%A2%E4%BB%98%E3%81%8D%E5%9B%9E%E7%AD%94%E3%81%AF%E3%80%8C%E7%AD%94%E3%81%88%E3%81%A0%E3%81%91%E3%80%8D%E3%81%AE%E6%8C%87%E7%A4%BA%E3%81%AB78.1%25%E3%81%A7%E9%81%95%E5%8F%8D%E3%80%82%E6%8E%A8%E8%AB%96%E3%81%A8%E6%A4%9C%E7%B4%A2%E3%82%92%E5%88%86%E3%81%91%E3%82%8BDSG%E3%81%A7%E3%80%81%E7%B2%BE%E5%BA%A6%E3%82%92%E4%BF%9D%E3%81%A1%E6%A4%9C%E7%B4%A2%E3%82%B3%E3%82%B9%E3%83%88%E3%82%9298%25%E8%B6%85%E5%89%8A%E6%B8%9B%E3%80%82%0A%23AI%20%23Claude%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-01.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">AIを「作る側」が、自分からブレーキを語り始めた。
+Anthropicは次期モデルの学習開始を延期し、OpenAIは超知能の賢さに上限を設けるべきだと提言。
+
+1. Anthropicは次期モデルの事前学習の開始を2027年1月に延期。社内では1万8000件を超えるセキュリティ上の問題を修正し、従来の最高水準を超えるモデルは訓練完了後14日間、能力向上の研究に使わない実験的措置も始めた。暗号解読のうわさとの関連は明らかになっていない。(ITmedia AI+)
+
+2. OpenAIは、超知能がどこまで賢くなるかの上限を、安全性への確信が高まるにつれて見直す形で設けるべきだと提言。基準の土台にはパープレキシティ（同社が「モデルのIQに最も近い近似」と呼ぶ指標）を挙げ、競争上は不利でもその推移を公開すると決めた。(OpenAI)
+
+3. 決め手は、フランス革命の亡命者を扱った2014年の博士論文の脚注。そこから辿った日記に、スケッチを描く場面が記されていた。AIが見つけるのは20分、歴史家がそれを書き上げるには丸3日ほどかかったという。(TechCrunch)
+
+4. DoorDashは、推論を担うLLMと検索を切り離す「DSG」を構築。検索サービスの切り替えやキャッシュの再利用を設定で扱えるようにした。同じ質問に、従来の検索付きでは245文字、DSGでは「Yes.」の3文字で答えた。(Hacker News)
+
+安全のために立ち止まる話と、AIが実際に成果を出す話が同じ日に並びました。
+毎朝4本、AIニュースを要点だけまとめています。見逃さないようフォローを、あとで読み返すなら保存をどうぞ。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #ChatGPT #Claude #AI活用 #LLM #AI安全性 #Anthropic #OpenAI #超知能 #アライメント #耐量子暗号 #歴史研究 #DoorDash #MCP #ArtificialIntelligence #GenerativeAI #AISafety #TechNews</pre>
+  <div class="count">892字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 66.1</span>
+      <span class="tag">興味度 80</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Anthropic、次期モデル学習を6週間以上延期</div>
+    <div style="color:var(--muted);font-size:.9rem">開発競争のさなかに、トップ企業が自分から開発を遅らせるのは異例です。暗号解読のうわさと重なったこともあり、AI安全性をめぐる業界の空気の変化を示しています。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 60.7</span>
+      <span class="tag">興味度 78</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">OpenAI、超知能の能力に上限設定を提言</div>
+    <div style="color:var(--muted);font-size:.9rem">最先端の開発企業が、自社AIの賢さに上限を設けるべきだと公に提案しました。パープレキシティを能力の共通指標にするという具体案も示しており、業界標準づくりの議論が進む可能性があります。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 46.9</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">OpenAI新モデル、謎の画家を20分で特定</div>
+    <div style="color:var(--muted);font-size:.9rem">数学やコードのように正解が明確な分野だけでなく、歴史研究でもAIが新しい発見をし始めています。専門家自身が「11カ月前の数学に似ている」と語っています。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 37.8</span>
+      <span class="tag">興味度 75</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">DoorDash、LLM検索コストを98%削減</div>
+    <div style="color:var(--muted);font-size:.9rem">検索を有効にするとLLMが指示を守らなくなるという、意外な落とし穴が明らかになりました。推論と検索を分けて設計することで、コストと信頼性の両方を改善できることを示しています。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
