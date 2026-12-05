@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-06 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-06　生成 12/06 08:38</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">研究</span>
+      <span class="tag">数字型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.itmedia.co.jp/news/article/2612/06/2000003749/" target="_blank" rel="noopener">OpenAIとAnthropic、AIで暗号の弱点発見</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">PQC移行を「数年先」から2027年上半期へ。
+AnthropicとOpenAIが共同声明。
+両社が未公開AIモデルのテスト中、暗号の一部に弱点を発見。
+弱点は以前から数学にあり、差し迫った脅威ではないとする。
+#AI #PQC
+（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 214 / 280（見た目 127字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=PQC%E7%A7%BB%E8%A1%8C%E3%82%92%E3%80%8C%E6%95%B0%E5%B9%B4%E5%85%88%E3%80%8D%E3%81%8B%E3%82%892027%E5%B9%B4%E4%B8%8A%E5%8D%8A%E6%9C%9F%E3%81%B8%E3%80%82%0AAnthropic%E3%81%A8OpenAI%E3%81%8C%E5%85%B1%E5%90%8C%E5%A3%B0%E6%98%8E%E3%80%82%0A%E4%B8%A1%E7%A4%BE%E3%81%8C%E6%9C%AA%E5%85%AC%E9%96%8BAI%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E4%B8%AD%E3%80%81%E6%9A%97%E5%8F%B7%E3%81%AE%E4%B8%80%E9%83%A8%E3%81%AB%E5%BC%B1%E7%82%B9%E3%82%92%E7%99%BA%E8%A6%8B%E3%80%82%0A%E5%BC%B1%E7%82%B9%E3%81%AF%E4%BB%A5%E5%89%8D%E3%81%8B%E3%82%89%E6%95%B0%E5%AD%A6%E3%81%AB%E3%81%82%E3%82%8A%E3%80%81%E5%B7%AE%E3%81%97%E8%BF%AB%E3%81%A3%E3%81%9F%E8%84%85%E5%A8%81%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A8%E3%81%99%E3%82%8B%E3%80%82%0A%23AI%20%23PQC%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">研究</span>
+      <span class="tag">物語型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener">AIが暗号の弱点発見、OpenAIらは「脅威でない」</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">発端はCloudflare CEOのX投稿だった。
+「RSAや楕円曲線暗号を使うものは影響しうる」と発信。その後ビットコインなどに売りが広がった。
+OpenAIとAnthropicは「差し迫った脅威ではない」と声明。
+#AI #仮想通貨
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 216 / 280（見た目 131字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］ビットコイン — この語が本文に見つかりません</div>
+        <div>［固有名詞］フェイク — この語が本文に見つかりません</div>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E7%99%BA%E7%AB%AF%E3%81%AFCloudflare%20CEO%E3%81%AEX%E6%8A%95%E7%A8%BF%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82%0A%E3%80%8CRSA%E3%82%84%E6%A5%95%E5%86%86%E6%9B%B2%E7%B7%9A%E6%9A%97%E5%8F%B7%E3%82%92%E4%BD%BF%E3%81%86%E3%82%82%E3%81%AE%E3%81%AF%E5%BD%B1%E9%9F%BF%E3%81%97%E3%81%86%E3%82%8B%E3%80%8D%E3%81%A8%E7%99%BA%E4%BF%A1%E3%80%82%E3%81%9D%E3%81%AE%E5%BE%8C%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AA%E3%81%A9%E3%81%AB%E5%A3%B2%E3%82%8A%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%9F%E3%80%82%0AOpenAI%E3%81%A8Anthropic%E3%81%AF%E3%80%8C%E5%B7%AE%E3%81%97%E8%BF%AB%E3%81%A3%E3%81%9F%E8%84%85%E5%A8%81%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%80%8D%E3%81%A8%E5%A3%B0%E6%98%8E%E3%80%82%0A%23AI%20%23%E4%BB%AE%E6%83%B3%E9%80%9A%E8%B2%A8%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">業界動向</span>
+      <span class="tag">対比型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" target="_blank" rel="noopener">YouTube、完全AI生成曲を収益分配から除外</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">AI曲は消さない。でもサブスク収益は渡さない。
+YouTubeは「完全AI」の曲を、音楽サブスク収益の分配から外すと発表。
+自分の声をAIで模倣した曲を探し、削除を依頼できるアーティスト向けツールも導入。
+#生成AI #YouTube
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 227 / 280（見た目 130字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］サブスク — この語が本文に見つかりません</div>
+        <div>［固有名詞］アーティスト — この語が本文に見つかりません</div>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=AI%E6%9B%B2%E3%81%AF%E6%B6%88%E3%81%95%E3%81%AA%E3%81%84%E3%80%82%E3%81%A7%E3%82%82%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E5%8F%8E%E7%9B%8A%E3%81%AF%E6%B8%A1%E3%81%95%E3%81%AA%E3%81%84%E3%80%82%0AYouTube%E3%81%AF%E3%80%8C%E5%AE%8C%E5%85%A8AI%E3%80%8D%E3%81%AE%E6%9B%B2%E3%82%92%E3%80%81%E9%9F%B3%E6%A5%BD%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E5%8F%8E%E7%9B%8A%E3%81%AE%E5%88%86%E9%85%8D%E3%81%8B%E3%82%89%E5%A4%96%E3%81%99%E3%81%A8%E7%99%BA%E8%A1%A8%E3%80%82%0A%E8%87%AA%E5%88%86%E3%81%AE%E5%A3%B0%E3%82%92AI%E3%81%A7%E6%A8%A1%E5%80%A3%E3%81%97%E3%81%9F%E6%9B%B2%E3%82%92%E6%8E%A2%E3%81%97%E3%80%81%E5%89%8A%E9%99%A4%E3%82%92%E4%BE%9D%E9%A0%BC%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E5%90%91%E3%81%91%E3%83%84%E3%83%BC%E3%83%AB%E3%82%82%E5%B0%8E%E5%85%A5%E3%80%82%0A%23%E7%94%9F%E6%88%90AI%20%23YouTube%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">ツール</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://github.com/needlestack/lest-c64" target="_blank" rel="noopener">LLMがC64向け3Dゲームをアセンブリで制作</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: C64 3D first person game written in assembly by an LLM</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">無改造のC64で、滑らかな一人称3Dは動くのか。
+LLMがアセンブリで書いた3Dゲームの答えは「予想以上」。
+従来作は10fps未満が多い中、文字モード描画や上下対称で上半分だけ計算するなどの工夫を重ねた。
+#AI #C64
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 220 / 280（見た目 126字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］アセンブリ — この語が本文に見つかりません</div>
+        <div>［固有名詞］ビットマップ — この語が本文に見つかりません</div>
+        <div>［固有名詞］ハードウェアスプライト — この語が本文に見つかりません</div>
+        <div>［固有名詞］キャッシュ — この語が本文に見つかりません</div>
+        <div>［固有名詞］ブラウザ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E7%84%A1%E6%94%B9%E9%80%A0%E3%81%AEC64%E3%81%A7%E3%80%81%E6%BB%91%E3%82%89%E3%81%8B%E3%81%AA%E4%B8%80%E4%BA%BA%E7%A7%B03D%E3%81%AF%E5%8B%95%E3%81%8F%E3%81%AE%E3%81%8B%E3%80%82%0ALLM%E3%81%8C%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AA%E3%81%A7%E6%9B%B8%E3%81%84%E3%81%9F3D%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E7%AD%94%E3%81%88%E3%81%AF%E3%80%8C%E4%BA%88%E6%83%B3%E4%BB%A5%E4%B8%8A%E3%80%8D%E3%80%82%0A%E5%BE%93%E6%9D%A5%E4%BD%9C%E3%81%AF10fps%E6%9C%AA%E6%BA%80%E3%81%8C%E5%A4%9A%E3%81%84%E4%B8%AD%E3%80%81%E6%96%87%E5%AD%97%E3%83%A2%E3%83%BC%E3%83%89%E6%8F%8F%E7%94%BB%E3%82%84%E4%B8%8A%E4%B8%8B%E5%AF%BE%E7%A7%B0%E3%81%A7%E4%B8%8A%E5%8D%8A%E5%88%86%E3%81%A0%E3%81%91%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B%E3%81%AA%E3%81%A9%E3%81%AE%E5%B7%A5%E5%A4%AB%E3%82%92%E9%87%8D%E3%81%AD%E3%81%9F%E3%80%82%0A%23AI%20%23C64%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-06.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">AIが、インターネットを守る暗号の弱点を見つけていた。
+OpenAIとAnthropicが共同声明で明らかにしました。
+
+1. NSAが12月2日に耐量子暗号（PQC）への即時移行を勧告した際、言及したのがこの発見でした。PQCは別の数学原理に基づく新しい標準で、今回の弱点は当てはまらないとのこと。両社は自社の移行完了を2027年上半期に前倒しします。(ITmedia AI+)
+
+2. Cloudflare CEOのMatthew Prince氏が「RSAや楕円曲線暗号を使うものは影響しうる」とXに投稿し、その後ビットコインなど仮想通貨に売りが広がりました。社会学者のZeynep Tufekci氏は騒ぎを「フェイク」としつつ、説明責任や監視の必要性を指摘しています。(TechCrunch)
+
+3. 対象は全編がAI生成の曲で、AI要素を一部含む曲とは区別。先月Tidalが同様の曲を禁止したのと同じ線引きです。AI曲自体はプラットフォームから削除せず、広告収益の扱いには触れていません。推薦では人間が作る高品質な音楽を優先し続けるとしています。(TechCrunch)
+
+4. LLMがアセンブリで書いたC64用の一人称3Dゲーム。ビットマップではなく文字モードで画面を描き、敵などはすべてハードウェアスプライト、変化のない領域は描き直さないキャッシュも採用。ブラウザやitch.ioですぐに遊べます。(Hacker News)
+
+暗号、音楽、レトロゲーム。AIの能力に、企業や作り手がそれぞれどう向き合っているかが見えた4本でした。
+毎朝4本、AIニュースを要点だけまとめています。見逃したくない方はフォローを、あとで読み返すなら保存を。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #Claude #OpenAI #Anthropic #AI活用 #サイバーセキュリティ #暗号技術 #耐量子暗号 #PQC #仮想通貨 #ビットコイン #YouTube #AI音楽 #C64 #レトロゲーム #LLM #TechNews #ArtificialIntelligence</pre>
+  <div class="count">902字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 69.7</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">OpenAIとAnthropic、AIで暗号の弱点発見</div>
+    <div style="color:var(--muted);font-size:.9rem">AIがインターネットを支える暗号の数学的な弱点を見つける段階に入りました。耐量子暗号への移行が、もはや遠い将来の課題ではないことを示しています。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 69.7</span>
+      <span class="tag">興味度 78</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIが暗号の弱点発見、OpenAIらは「脅威でない」</div>
+    <div style="color:var(--muted);font-size:.9rem">AI研究の成果ひとつで、仮想通貨市場まで動揺しました。先端AIの能力がどう伝わるかが、社会や市場に大きく影響することを示しています。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 58.9</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">YouTube、完全AI生成曲を収益分配から除外</div>
+    <div style="color:var(--muted);font-size:.9rem">大手プラットフォームが、AI生成曲と人間の音楽家への収益分配に線を引きました。AI生成コンテンツでの収益化ルールに先例を作る動きです。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 31.5</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">LLMがC64向け3Dゲームをアセンブリで制作</div>
+    <div style="color:var(--muted);font-size:.9rem">高度な最適化が欠かせないレトロ機向けのアセンブリ開発でも、LLMが力を発揮しています。AIによるコーディングの守備範囲の広さを示す例です。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
