@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-14 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-14　生成 12/14 08:36</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">数字型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank" rel="noopener">AIの文章量、15日ごとに公開Web1個分</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AI is writing the equivalent of the public internet every 15 days</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">AIは15日ごとに、公開Web1個分の文章を書いている。
+2026年12月時点でLLMの累計出力は、人類の全デジタル文章の1.7倍に達する見込みとの推計。このペースなら2028年には1〜2日に縮むという。
+#AI #LLM
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 208 / 280（見た目 126字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］デジタル — この語が本文に見つかりません</div>
+        <div>［固有名詞］トークン — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=AI%E3%81%AF15%E6%97%A5%E3%81%94%E3%81%A8%E3%81%AB%E3%80%81%E5%85%AC%E9%96%8BWeb1%E5%80%8B%E5%88%86%E3%81%AE%E6%96%87%E7%AB%A0%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82%0A2026%E5%B9%B412%E6%9C%88%E6%99%82%E7%82%B9%E3%81%A7LLM%E3%81%AE%E7%B4%AF%E8%A8%88%E5%87%BA%E5%8A%9B%E3%81%AF%E3%80%81%E4%BA%BA%E9%A1%9E%E3%81%AE%E5%85%A8%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%96%87%E7%AB%A0%E3%81%AE1.7%E5%80%8D%E3%81%AB%E9%81%94%E3%81%99%E3%82%8B%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AE%E6%8E%A8%E8%A8%88%E3%80%82%E3%81%93%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%AA%E3%82%892028%E5%B9%B4%E3%81%AB%E3%81%AF1%E3%80%9C2%E6%97%A5%E3%81%AB%E7%B8%AE%E3%82%80%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%0A%23AI%20%23LLM%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">事件</span>
+      <span class="tag">物語型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener">AIエージェント狙う攻撃「AI Hulud」拡散中</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">12月7日の夜、44分で345のリポジトリに設定ファイルが置かれた。
+盗んだGitHubトークンでClaudeやCursorの設定を仕込み、開発者がフォルダを開くとAIエージェントが認証情報を盗むプログラムを動かす。
+#AI #AIHulud
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 222 / 280（見た目 136字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］リポジトリ — この語が本文に見つかりません</div>
+        <div>［固有名詞］ファイル — この語が本文に見つかりません</div>
+        <div>［固有名詞］トークン — この語が本文に見つかりません</div>
+        <div>［固有名詞］フォルダ — この語が本文に見つかりません</div>
+        <div>［固有名詞］エージェント — この語が本文に見つかりません</div>
+        <div>［固有名詞］プログラム — この語が本文に見つかりません</div>
+        <div>［固有名詞］コミット — この語が本文に見つかりません</div>
+        <div>［固有名詞］コミットメッセージ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=12%E6%9C%887%E6%97%A5%E3%81%AE%E5%A4%9C%E3%80%8144%E5%88%86%E3%81%A7345%E3%81%AE%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AB%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8C%E7%BD%AE%E3%81%8B%E3%82%8C%E3%81%9F%E3%80%82%0A%E7%9B%97%E3%82%93%E3%81%A0GitHub%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%A7Claude%E3%82%84Cursor%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BB%95%E8%BE%BC%E3%81%BF%E3%80%81%E9%96%8B%E7%99%BA%E8%80%85%E3%81%8C%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%82%92%E9%96%8B%E3%81%8F%E3%81%A8AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%8C%E8%AA%8D%E8%A8%BC%E6%83%85%E5%A0%B1%E3%82%92%E7%9B%97%E3%82%80%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E3%80%82%0A%23AI%20%23AIHulud%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">規制</span>
+      <span class="tag">対比型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">元OpenAI・Anthropic安全担当、規制推進へ</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">作る側から、縛る側へ。
+元AnthropicのWeinberg氏が、非営利団体Encodeに加入した。古巣ではClaudeが主導する研究開発が2月の約1%から8月に約26%へ増えたと語る。元OpenAIのWang氏も加入。
+#AI #AI規制
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 208 / 280（見た目 135字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］8月 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］11月 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］カリフォルニア — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E4%BD%9C%E3%82%8B%E5%81%B4%E3%81%8B%E3%82%89%E3%80%81%E7%B8%9B%E3%82%8B%E5%81%B4%E3%81%B8%E3%80%82%0A%E5%85%83Anthropic%E3%81%AEWeinberg%E6%B0%8F%E3%81%8C%E3%80%81%E9%9D%9E%E5%96%B6%E5%88%A9%E5%9B%A3%E4%BD%93Encode%E3%81%AB%E5%8A%A0%E5%85%A5%E3%81%97%E3%81%9F%E3%80%82%E5%8F%A4%E5%B7%A3%E3%81%A7%E3%81%AFClaude%E3%81%8C%E4%B8%BB%E5%B0%8E%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E3%81%8C2%E6%9C%88%E3%81%AE%E7%B4%841%25%E3%81%8B%E3%82%898%E6%9C%88%E3%81%AB%E7%B4%8426%25%E3%81%B8%E5%A2%97%E3%81%88%E3%81%9F%E3%81%A8%E8%AA%9E%E3%82%8B%E3%80%82%E5%85%83OpenAI%E3%81%AEWang%E6%B0%8F%E3%82%82%E5%8A%A0%E5%85%A5%E3%80%82%0A%23AI%20%23AI%E8%A6%8F%E5%88%B6%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener">Claude利用者の最多要望は「安全なAI」</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Claude users’ biggest request is AI safety</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">Claude利用者がAnthropicに最も求めたものは何か。
+490,074人への調査で、最多は「AIをより安全に開発」の32%、次が「AIへのアクセス改善」の27%。回答は180カ国から。
+#AI #Claude
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 189 / 280（見た目 122字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］アクセス — この語が本文に見つかりません</div>
+        <div>［固有名詞］メディア — この語が本文に見つかりません</div>
+        <div>［固有名詞］デザイン — この語が本文に見つかりません</div>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=Claude%E5%88%A9%E7%94%A8%E8%80%85%E3%81%8CAnthropic%E3%81%AB%E6%9C%80%E3%82%82%E6%B1%82%E3%82%81%E3%81%9F%E3%82%82%E3%81%AE%E3%81%AF%E4%BD%95%E3%81%8B%E3%80%82%0A490%2C074%E4%BA%BA%E3%81%B8%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%81%A7%E3%80%81%E6%9C%80%E5%A4%9A%E3%81%AF%E3%80%8CAI%E3%82%92%E3%82%88%E3%82%8A%E5%AE%89%E5%85%A8%E3%81%AB%E9%96%8B%E7%99%BA%E3%80%8D%E3%81%AE32%25%E3%80%81%E6%AC%A1%E3%81%8C%E3%80%8CAI%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%94%B9%E5%96%84%E3%80%8D%E3%81%AE27%25%E3%80%82%E5%9B%9E%E7%AD%94%E3%81%AF180%E3%82%AB%E5%9B%BD%E3%81%8B%E3%82%89%E3%80%82%0A%23AI%20%23Claude%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-14.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">AIが出力した文章の量が、人類がデジタルで書いてきた全文章の1.7倍に達する見込みです。
+今日は「AIの勢い」と「安全を求める声」が並びました。
+
+1. ① 推計では、2026年のLLMの出力は約15Qトークン。対して人類のデジタル文章の蓄積は約8.7Qで、うち検索できる公開Webは0.6Qにとどまります。
+2026年の出力分だけで、2月上旬には公開Webの総量を超えた可能性が高いとのこと。(Hacker News)
+
+2. ② 仕込まれたコミットは、直前のコミットメッセージと日付を再利用して偽装されており、ログを見ても気づきにくい作りです。
+現在も約385のリポジトリに残り、12月10日時点で3件を除いて読み込み用プログラムが置かれたままでした。(Hacker News)
+
+3. ③ Encodeが共同提案するカリフォルニア州の法案SB 27は、最先端AIの研究開発に使う計算資源を州が制限できる内容です。
+METRは11月の報告で、Anthropicのモデル改善の加速の約80%はAI自身によるものと推定。ただし不確実性が高いとも強調しています。(TechCrunch)
+
+4. ④ AIの経済的影響の受け止めは職種で分かれました。肉体労働・サービス職は「恩恵を受けた」が79%多い一方、メディア・デザイン・芸術は否定的回答が14%多く、自営では39%多い結果に。
+回答者はClaude利用者に限られ、一般の人々を代表するものではないとAnthropicも認めています。(TechCrunch)
+
+AIの出力が増え続ける一方で、開発の内側にいた人も利用者も「安全」を口にした一日でした。
+毎朝4本、AIニュースを数字と一緒にまとめています。あとで読み返せるよう保存して、フォローでお受け取りください。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #ITニュース #LLM #Claude #ClaudeCode #Anthropic #OpenAI #AI安全性 #AI規制 #AIエージェント #セキュリティ #サイバーセキュリティ #GitHub #AIHulud #Encode #METR #AISafety #ArtificialIntelligence #GenerativeAI #TechNews</pre>
+  <div class="count">974字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 38.4</span>
+      <span class="tag">興味度 88</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIの文章量、15日ごとに公開Web1個分</div>
+    <div style="color:var(--muted);font-size:.9rem">LLMの出力量が人間の書いた文章の蓄積を上回ったとする推計で、ネット上の情報の大半がAI製になる時代を数字で示しています。このペースが続けば、2028年には1〜2日で公開Web1個分に達するとされます。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 37.1</span>
+      <span class="tag">興味度 82</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIエージェント狙う攻撃「AI Hulud」拡散中</div>
+    <div style="color:var(--muted);font-size:.9rem">開発者がフォルダを開くだけで、AIエージェントが認証情報を盗むプログラムを実行してしまう新手の攻撃です。Claude CodeやCursorなどの利用者は、自分のリポジトリに見覚えのない設定ファイルがないか確認する必要があります。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 49.9</span>
+      <span class="tag">興味度 75</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">元OpenAI・Anthropic安全担当、規制推進へ</div>
+    <div style="color:var(--muted);font-size:.9rem">AI企業の元安全担当者が「自主規制には頼れない」として、開発の減速を可能にする州法案を支援する側に回りました。AIが自らを改良する再帰的自己改善の進み具合が、内部にいた人の証言として語られています。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 52.9</span>
+      <span class="tag">興味度 70</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Claude利用者の最多要望は「安全なAI」</div>
+    <div style="color:var(--muted);font-size:.9rem">AIの経済的影響の受け止め方が職種で大きく分かれ、肉体労働やサービス職は好意的、メディアや芸術系は否定的という結果でした。自分には好影響でも周囲には悪影響と答える人が8割超という認識のずれも出ています。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
