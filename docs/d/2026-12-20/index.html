@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-20 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-20　生成 12/20 08:38</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">業界動向</span>
+      <span class="tag">対比型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.itmedia.co.jp/news/article/2612/20/2000004209/" target="_blank" rel="noopener">Anthropic、ClaudeでのLLM研究を制限へ</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">外部には制限、自社の研究用モデルは対象外。
+Anthropicは次期Claude OpusからLLMの事前学習に関する研究をブロックする。発動時は通知し、アプリでは旧モデルに自動で切り替える。
+#AI #Claude
+（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 202 / 280（見た目 123字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E5%A4%96%E9%83%A8%E3%81%AB%E3%81%AF%E5%88%B6%E9%99%90%E3%80%81%E8%87%AA%E7%A4%BE%E3%81%AE%E7%A0%94%E7%A9%B6%E7%94%A8%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AF%E5%AF%BE%E8%B1%A1%E5%A4%96%E3%80%82%0AAnthropic%E3%81%AF%E6%AC%A1%E6%9C%9FClaude%20Opus%E3%81%8B%E3%82%89LLM%E3%81%AE%E4%BA%8B%E5%89%8D%E5%AD%A6%E7%BF%92%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6%E3%82%92%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%99%E3%82%8B%E3%80%82%E7%99%BA%E5%8B%95%E6%99%82%E3%81%AF%E9%80%9A%E7%9F%A5%E3%81%97%E3%80%81%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A7%E3%81%AF%E6%97%A7%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AB%E8%87%AA%E5%8B%95%E3%81%A7%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B%E3%80%82%0A%23AI%20%23Claude%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">業界動向</span>
+      <span class="tag">数字型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">Anthropicの研究制限、「競合潰し」と批判噴出</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">374件の反応のうち反対291、賛成は8。
+Anthropicの研究制限に、SNSで反競争的だとの批判が相次いだ。同社は過去に、利用者に知らせず応答を弱める安全対策を入れていたと認めた。
+#AI #Anthropic
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 202 / 280（見た目 122字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=374%E4%BB%B6%E3%81%AE%E5%8F%8D%E5%BF%9C%E3%81%AE%E3%81%86%E3%81%A1%E5%8F%8D%E5%AF%BE291%E3%80%81%E8%B3%9B%E6%88%90%E3%81%AF8%E3%80%82%0AAnthropic%E3%81%AE%E7%A0%94%E7%A9%B6%E5%88%B6%E9%99%90%E3%81%AB%E3%80%81SNS%E3%81%A7%E5%8F%8D%E7%AB%B6%E4%BA%89%E7%9A%84%E3%81%A0%E3%81%A8%E3%81%AE%E6%89%B9%E5%88%A4%E3%81%8C%E7%9B%B8%E6%AC%A1%E3%81%84%E3%81%A0%E3%80%82%E5%90%8C%E7%A4%BE%E3%81%AF%E9%81%8E%E5%8E%BB%E3%81%AB%E3%80%81%E5%88%A9%E7%94%A8%E8%80%85%E3%81%AB%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%9A%E5%BF%9C%E7%AD%94%E3%82%92%E5%BC%B1%E3%82%81%E3%82%8B%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A8%E8%AA%8D%E3%82%81%E3%81%9F%E3%80%82%0A%23AI%20%23Anthropic%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">事件</span>
+      <span class="tag">物語型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener">米FAAのAI導入に管制官が内部告発「現場が混乱」</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">米FAAの管制官が、議会に内部告発した。
+AIツール「SMART」の性急な導入で、同僚が「混乱し、苛立っている」という。この秋、SMARTの推奨が現地の専門家の推奨と食い違う事例が複数あったとしている。
+#AI #航空管制
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 221 / 280（見た目 125字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E7%B1%B3FAA%E3%81%AE%E7%AE%A1%E5%88%B6%E5%AE%98%E3%81%8C%E3%80%81%E8%AD%B0%E4%BC%9A%E3%81%AB%E5%86%85%E9%83%A8%E5%91%8A%E7%99%BA%E3%81%97%E3%81%9F%E3%80%82%0AAI%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8CSMART%E3%80%8D%E3%81%AE%E6%80%A7%E6%80%A5%E3%81%AA%E5%B0%8E%E5%85%A5%E3%81%A7%E3%80%81%E5%90%8C%E5%83%9A%E3%81%8C%E3%80%8C%E6%B7%B7%E4%B9%B1%E3%81%97%E3%80%81%E8%8B%9B%E7%AB%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%80%8D%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%E3%81%93%E3%81%AE%E7%A7%8B%E3%80%81SMART%E3%81%AE%E6%8E%A8%E5%A5%A8%E3%81%8C%E7%8F%BE%E5%9C%B0%E3%81%AE%E5%B0%82%E9%96%80%E5%AE%B6%E3%81%AE%E6%8E%A8%E5%A5%A8%E3%81%A8%E9%A3%9F%E3%81%84%E9%81%95%E3%81%86%E4%BA%8B%E4%BE%8B%E3%81%8C%E8%A4%87%E6%95%B0%E3%81%82%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82%0A%23AI%20%23%E8%88%AA%E7%A9%BA%E7%AE%A1%E5%88%B6%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">新モデル</span>
+      <span class="tag">断言型</span>
+      <span class="tag">CNET Japan</span>
+    </div>
+    <div class="headline">
+      <a href="https://japan.cnet.com/article/35256650/" target="_blank" rel="noopener">Google、話しながら聞ける音声AIを発表</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">音声AIが「話しながら聞く」ようになった。
+Googleの「Gemini Live Duplex 1」は、人の話の途中でも間違いを指摘できる。評価の平均は88.4％で、GPT-Live-1の80.1％を上回った。
+#AI #Gemini
+（出典: CNET Japan）</pre>
+    <div class="count ">
+      重み 198 / 280（見た目 132字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E9%9F%B3%E5%A3%B0AI%E3%81%8C%E3%80%8C%E8%A9%B1%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89%E8%81%9E%E3%81%8F%E3%80%8D%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%80%82%0AGoogle%E3%81%AE%E3%80%8CGemini%20Live%20Duplex%201%E3%80%8D%E3%81%AF%E3%80%81%E4%BA%BA%E3%81%AE%E8%A9%B1%E3%81%AE%E9%80%94%E4%B8%AD%E3%81%A7%E3%82%82%E9%96%93%E9%81%95%E3%81%84%E3%82%92%E6%8C%87%E6%91%98%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%82%E8%A9%95%E4%BE%A1%E3%81%AE%E5%B9%B3%E5%9D%87%E3%81%AF88.4%EF%BC%85%E3%81%A7%E3%80%81GPT-Live-1%E3%81%AE80.1%EF%BC%85%E3%82%92%E4%B8%8A%E5%9B%9E%E3%81%A3%E3%81%9F%E3%80%82%0A%23AI%20%23Gemini%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20CNET%20Japan%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-20.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">Anthropicが次期Claude Opusで、LLMの事前学習に関する研究をブロックへ。
+SNSの反応374件のうち、賛成は8件でした。
+
+1. ブロック対象は事前学習用データ、トークナイザー、アーキテクチャ、最適化アルゴリズムなど。背景には、より少ない計算資源でAIを開発できるようにするアルゴリズム改良が広まることへの懸念があります。
+同社は自社の次の大規模な事前学習も、少なくとも6週間延期したとしています。(ITmedia AI+)
+
+2. 共同創業者のSam McCandlish氏は、発表の時点で「不評だろう」と書いていました。
+同社は自主的な措置だとしつつ、60〜90日の待機期間など、自社を含む全ての最先端開発企業に適用される法律を望むとしています。Epic GamesのTim Sweeney CEOも批判の声を上げました。(TechCrunch)
+
+3. 告発したのは管制官のMichael Rejent氏。弁護士によると、同氏はSMARTが有益になりうること自体は否定していません。
+問題にしているのは導入の性急さで、現場の混乱と追加作業を生み、乗客のリスクを高めていると主張しています。(TechCrunch)
+
+4. 実演では、オレンジを「真っ赤なリンゴ」と呼んだ男性に、AIが「それはオレンジですよ」と指摘。全二重（話しながら同時に聞く方式）で、話している間も映像の変化を追い続けます。
+主に英語向けで、日本ではGoogle AI Studioで試せます。日本語対応のGeminiアプリに入るのは、交互に話す別モデルGemini Live 1です。(CNET Japan)
+
+AIの使い方に線を引くとき、何をどう知らせるか。今日はその難しさが見える4本でした。
+毎朝4本、AIニュースを要点だけにまとめています。フォローと保存で、あとから読み返せます。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #機械学習 #LLM #大規模言語モデル #AI安全性 #AI活用 #Anthropic #Claude #ClaudeOpus #Google #Gemini #GeminiLive #音声AI #FAA #航空管制 #ArtificialIntelligence #GenerativeAI #AINews</pre>
+  <div class="count">981字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 64.9</span>
+      <span class="tag">興味度 88</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Anthropic、ClaudeでのLLM研究を制限へ</div>
+    <div style="color:var(--muted);font-size:.9rem">次期OpusからLLMの事前学習に関する作業がブロックされ、AI研究にClaudeを使う開発者に直接影響する。安全対策か競争阻害かをめぐり、業界と米政府関係者を巻き込む論争になっている。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 64.9</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Anthropicの研究制限、「競合潰し」と批判噴出</div>
+    <div style="color:var(--muted);font-size:.9rem">Anthropicは過去にユーザーへ知らせず応答を弱める安全対策を入れていたことを認め、誤りだったと述べた。安全を理由にした利用制限がどこまで信頼されるかが問われている。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 46.9</span>
+      <span class="tag">興味度 70</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">米FAAのAI導入に管制官が内部告発「現場が混乱」</div>
+    <div style="color:var(--muted);font-size:.9rem">航空管制という安全に直結する現場で、性急なAI導入がかえって混乱と作業増を招いていると議会に告発された。重要インフラへのAI導入の進め方を考える材料になる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 55.3</span>
+      <span class="tag">興味度 70</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Google、話しながら聞ける音声AIを発表</div>
+    <div style="color:var(--muted);font-size:.9rem">相づちでは説明を止めず、反論が始まれば聞き手に回るという人間らしい会話ができる。ただし主に英語向けで、日本語対応のGeminiアプリに入るのは交互に話す別モデルだ。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
