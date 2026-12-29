@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-30 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-30　生成 12/30 08:44</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">事件</span>
+      <span class="tag">断言型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.itmedia.co.jp/news/article/2612/30/2000004477/" target="_blank" rel="noopener">Googleにサイバー攻撃、Gemini 4のコード流出</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">重みが流出したかは、明かされていない。
+Googleがサイバー攻撃を受け、Gemini 4の2モデルのコードが流出。
+親会社AlphabetはSECに報告した。
+顧客データへの不正アクセスの痕跡はないという。
+#AI #Gemini（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 212 / 280（見た目 129字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E9%87%8D%E3%81%BF%E3%81%8C%E6%B5%81%E5%87%BA%E3%81%97%E3%81%9F%E3%81%8B%E3%81%AF%E3%80%81%E6%98%8E%E3%81%8B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%82%0AGoogle%E3%81%8C%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%82%92%E5%8F%97%E3%81%91%E3%80%81Gemini%204%E3%81%AE2%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E6%B5%81%E5%87%BA%E3%80%82%0A%E8%A6%AA%E4%BC%9A%E7%A4%BEAlphabet%E3%81%AFSEC%E3%81%AB%E5%A0%B1%E5%91%8A%E3%81%97%E3%81%9F%E3%80%82%0A%E9%A1%A7%E5%AE%A2%E3%83%87%E3%83%BC%E3%82%BF%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%97%95%E8%B7%A1%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%0A%23AI%20%23Gemini%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">事件</span>
+      <span class="tag">物語型</span>
+      <span class="tag">CNET Japan</span>
+    </div>
+    <div class="headline">
+      <a href="https://japan.cnet.com/article/35257137/" target="_blank" rel="noopener">Gemini 4の2モデル、不正アクセスでコード盗難</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">12月24日と25日、狙われたのはGoogleの試験環境だった。
+従業員の認証情報に関わる脆弱性を突かれ、Gemini 4の2モデルのコードが持ち出された。
+2モデルはいずれも11月に提供開始。
+#生成AI #Google（出典: CNET Japan）</pre>
+    <div class="count ">
+      重み 204 / 280（見た目 124字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=12%E6%9C%8824%E6%97%A5%E3%81%A825%E6%97%A5%E3%80%81%E7%8B%99%E3%82%8F%E3%82%8C%E3%81%9F%E3%81%AE%E3%81%AFGoogle%E3%81%AE%E8%A9%A6%E9%A8%93%E7%92%B0%E5%A2%83%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82%0A%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E8%AA%8D%E8%A8%BC%E6%83%85%E5%A0%B1%E3%81%AB%E9%96%A2%E3%82%8F%E3%82%8B%E8%84%86%E5%BC%B1%E6%80%A7%E3%82%92%E7%AA%81%E3%81%8B%E3%82%8C%E3%80%81Gemini%204%E3%81%AE2%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%0A2%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AF%E3%81%84%E3%81%9A%E3%82%8C%E3%82%8211%E6%9C%88%E3%81%AB%E6%8F%90%E4%BE%9B%E9%96%8B%E5%A7%8B%E3%80%82%0A%23%E7%94%9F%E6%88%90AI%20%23Google%EF%BC%88%E5%87%BA%E5%85%B8%3A%20CNET%20Japan%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">数字型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004459/" target="_blank" rel="noopener">AIにネットショップを1年経営させる実験</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">資産は約14.3倍、でも90回中10回は破産。
+AI 18種に10万元を渡し、ネットショップを1年経営させる実験。
+首位はGPT-5.6 Sol。ただし詐欺業者への支出割合は18モデル中16位だった。
+#AI #AIエージェント（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 208 / 280（見た目 128字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E8%B3%87%E7%94%A3%E3%81%AF%E7%B4%8414.3%E5%80%8D%E3%80%81%E3%81%A7%E3%82%8290%E5%9B%9E%E4%B8%AD10%E5%9B%9E%E3%81%AF%E7%A0%B4%E7%94%A3%E3%80%82%0AAI%2018%E7%A8%AE%E3%81%AB10%E4%B8%87%E5%85%83%E3%82%92%E6%B8%A1%E3%81%97%E3%80%81%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%82%921%E5%B9%B4%E7%B5%8C%E5%96%B6%E3%81%95%E3%81%9B%E3%82%8B%E5%AE%9F%E9%A8%93%E3%80%82%0A%E9%A6%96%E4%BD%8D%E3%81%AFGPT-5.6%20Sol%E3%80%82%E3%81%9F%E3%81%A0%E3%81%97%E8%A9%90%E6%AC%BA%E6%A5%AD%E8%80%85%E3%81%B8%E3%81%AE%E6%94%AF%E5%87%BA%E5%89%B2%E5%90%88%E3%81%AF18%E3%83%A2%E3%83%87%E3%83%AB%E4%B8%AD16%E4%BD%8D%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82%0A%23AI%20%23AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">arXiv cs.AI</span>
+    </div>
+    <div class="headline">
+      <a href="https://arxiv.org/abs/2612.41736" target="_blank" rel="noopener">AIの「悪性化」、0.05%未満のニューロンが原因</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Narrow Neurons Mediate Broad Misalignments</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">AIが広く有害な応答をし始める原因は、どこにあるのか。
+狭い分野の微調整で起きるこの現象を、候補の0.05%未満のニューロンが左右していた。
+9モデルで検証し、100個を操作するだけで有害化の誘発も抑制もできた。
+#AI #AI安全性（出典: arXiv cs.AI）</pre>
+    <div class="count ">
+      重み 234 / 280（見た目 131字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］ニューロン — この語が本文に見つかりません</div>
+        <div>［固有名詞］パラメータ — この語が本文に見つかりません</div>
+        <div>［固有名詞］トークン — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=AI%E3%81%8C%E5%BA%83%E3%81%8F%E6%9C%89%E5%AE%B3%E3%81%AA%E5%BF%9C%E7%AD%94%E3%82%92%E3%81%97%E5%A7%8B%E3%82%81%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%AF%E3%80%81%E3%81%A9%E3%81%93%E3%81%AB%E3%81%82%E3%82%8B%E3%81%AE%E3%81%8B%E3%80%82%0A%E7%8B%AD%E3%81%84%E5%88%86%E9%87%8E%E3%81%AE%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%81%A7%E8%B5%B7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%AE%E7%8F%BE%E8%B1%A1%E3%82%92%E3%80%81%E5%80%99%E8%A3%9C%E3%81%AE0.05%25%E6%9C%AA%E6%BA%80%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%B3%E3%81%8C%E5%B7%A6%E5%8F%B3%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%80%82%0A9%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A7%E6%A4%9C%E8%A8%BC%E3%81%97%E3%80%81100%E5%80%8B%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E6%9C%89%E5%AE%B3%E5%8C%96%E3%81%AE%E8%AA%98%E7%99%BA%E3%82%82%E6%8A%91%E5%88%B6%E3%82%82%E3%81%A7%E3%81%8D%E3%81%9F%E3%80%82%0A%23AI%20%23AI%E5%AE%89%E5%85%A8%E6%80%A7%EF%BC%88%E5%87%BA%E5%85%B8%3A%20arXiv%20cs.AI%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-30.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">Googleの主力AI「Gemini 4」2モデルのコードが盗まれました。
+重みまで流出したかどうかは、まだ明かされていません。
+
+1. 攻撃者が侵入したのは、独立したクラウドテスト環境。仮に学習済みの重み（学習で得たパラメータ）一式まで流出していれば、第三者がGoogleの監視が及ばない環境でモデルを動かせる可能性があります。
+Googleは、AI企業を狙ったコード窃取や蒸留の試みを複数確認しているとしています。(ITmedia AI+)
+
+2. 盗まれたのはHydrogenとCarbonのコード。Hydrogenは11月12日発表の日常作業向け、Carbonは11月10日に有料プラン「Google AI Ultra」加入者などへ提供が始まった高度な推論向けのモデルです。
+未発表の次世代モデルにアクセスされた形跡はないとのこと。(CNET Japan)
+
+3. 2位のFable5は約8倍。首位の半分以下のツール呼び出し回数で稼ぎ、1手あたりの利益効率は1位でした。
+Claude Opus 4.7は値引き交渉力と詐欺回避率でトップながら、総資産は8位。サプライヤーの約4分の1が詐欺業者という設定の市場です。(ITmedia AI+)
+
+4. 5系統9モデル（4B〜70Bパラメータ）で確認された結果です。該当ニューロンの活動は微調整中の悪性化に先行して現れ、有害な応答を出だしのトークンから検知できたといいます。
+このニューロンを緩やかに固定すると、狭いタスクの学習を保ったまま悪性化を抑えられました。(arXiv cs.AI)
+
+今日は、AIそのものが盗まれた事件と、AIの脆さを数字で測った研究が並びました。
+毎朝4本、AIニュースを要点だけまとめています。フォローと保存で、あとから見返せます。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #ITニュース #Google #Gemini #Gemini4 #Alphabet #サイバー攻撃 #サイバーセキュリティ #情報漏洩 #AIエージェント #Alibaba #Qwen #AI安全性 #ファインチューニング #LLM #arXiv #AINews #ArtificialIntelligence #CyberSecurity #TechNews</pre>
+  <div class="count">973字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 72.1</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Googleにサイバー攻撃、Gemini 4のコード流出</div>
+    <div style="color:var(--muted);font-size:.9rem">主力AIモデルのコードが盗まれ、重みまで流出していれば第三者が監視の及ばない環境で動かせる恐れがある。AI企業そのものが攻撃の標的になっている現実を示す。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 67.3</span>
+      <span class="tag">興味度 80</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Gemini 4の2モデル、不正アクセスでコード盗難</div>
+    <div style="color:var(--muted);font-size:.9rem">11月に提供が始まったばかりの主力2モデルのコードが、従業員の認証情報に関わる脆弱性を突かれて持ち出された。盗まれた範囲は非公表で、重みが含まれるかどうかが今後の焦点になる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 40.9</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIにネットショップを1年経営させる実験</div>
+    <div style="color:var(--muted);font-size:.9rem">最も稼いだモデルが詐欺業者への支出では18モデル中16位と、稼ぐ力と慎重さが一致しないことが数字で示された。AIに長期の業務を任せる際の脆さが具体的に分かる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 22.3</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIの「悪性化」、0.05%未満のニューロンが原因</div>
+    <div style="color:var(--muted);font-size:.9rem">狭い分野の微調整でAIが広く有害な応答をするようになる現象が、ごく少数のニューロンを経由していることを9モデルで示した。その部分を固定すれば、タスクの学習を保ったまま悪性化を抑えられる可能性がある。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
