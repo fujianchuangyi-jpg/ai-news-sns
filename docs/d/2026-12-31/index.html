@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2026-12-31 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2026-12-31　生成 12/31 08:44</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">事件</span>
+      <span class="tag">対比型</span>
+      <span class="tag">ITmedia AI+</span>
+    </div>
+    <div class="headline">
+      <a href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/" target="_blank" rel="noopener">Google、Gemini 4の2モデルでコード流出</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: 米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">流出したのはコード。モデルの重みには言及なし。
+GoogleがGemini 4の2モデルでコード流出を公表。12月24・25日、従業員の認証情報に関する脆弱性を突かれテスト環境に侵入された。法執行機関と調査中。
+#AI #Gemini
+（出典: ITmedia AI+）</pre>
+    <div class="count ">
+      重み 222 / 280（見た目 132字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E6%B5%81%E5%87%BA%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E3%82%B3%E3%83%BC%E3%83%89%E3%80%82%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E9%87%8D%E3%81%BF%E3%81%AB%E3%81%AF%E8%A8%80%E5%8F%8A%E3%81%AA%E3%81%97%E3%80%82%0AGoogle%E3%81%8CGemini%204%E3%81%AE2%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A7%E3%82%B3%E3%83%BC%E3%83%89%E6%B5%81%E5%87%BA%E3%82%92%E5%85%AC%E8%A1%A8%E3%80%8212%E6%9C%8824%E3%83%BB25%E6%97%A5%E3%80%81%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E8%AA%8D%E8%A8%BC%E6%83%85%E5%A0%B1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%84%86%E5%BC%B1%E6%80%A7%E3%82%92%E7%AA%81%E3%81%8B%E3%82%8C%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83%E3%81%AB%E4%BE%B5%E5%85%A5%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%E6%B3%95%E5%9F%B7%E8%A1%8C%E6%A9%9F%E9%96%A2%E3%81%A8%E8%AA%BF%E6%9F%BB%E4%B8%AD%E3%80%82%0A%23AI%20%23Gemini%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ITmedia%20AI%2B%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">業界動向</span>
+      <span class="tag">数字型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026" target="_blank" rel="noopener">SpotifyのAIアーティスト、半年で聴取者66%減</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">1430万人が490万人に。半年で66%減った。
+SpotifyのAIアーティスト上位18組の月間リスナーを6月と12月で比べた結果。最大の下落は87%減。一方、既存曲のAIカバーは20%減にとどまった。
+#生成AI #Spotify
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 210 / 280（見た目 132字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］1430万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］490万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］4400万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］5700回 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］アーティスト — この語が本文に見つかりません</div>
+        <div>［固有名詞］リスナー — この語が本文に見つかりません</div>
+        <div>［固有名詞］アレンジ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=1430%E4%B8%87%E4%BA%BA%E3%81%8C490%E4%B8%87%E4%BA%BA%E3%81%AB%E3%80%82%E5%8D%8A%E5%B9%B4%E3%81%A766%25%E6%B8%9B%E3%81%A3%E3%81%9F%E3%80%82%0ASpotify%E3%81%AEAI%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E4%B8%8A%E4%BD%8D18%E7%B5%84%E3%81%AE%E6%9C%88%E9%96%93%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E3%82%926%E6%9C%88%E3%81%A812%E6%9C%88%E3%81%A7%E6%AF%94%E3%81%B9%E3%81%9F%E7%B5%90%E6%9E%9C%E3%80%82%E6%9C%80%E5%A4%A7%E3%81%AE%E4%B8%8B%E8%90%BD%E3%81%AF87%25%E6%B8%9B%E3%80%82%E4%B8%80%E6%96%B9%E3%80%81%E6%97%A2%E5%AD%98%E6%9B%B2%E3%81%AEAI%E3%82%AB%E3%83%90%E3%83%BC%E3%81%AF20%25%E6%B8%9B%E3%81%AB%E3%81%A8%E3%81%A9%E3%81%BE%E3%81%A3%E3%81%9F%E3%80%82%0A%23%E7%94%9F%E6%88%90AI%20%23Spotify%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">arXiv cs.AI</span>
+    </div>
+    <div class="headline">
+      <a href="https://arxiv.org/abs/2612.45723" target="_blank" rel="noopener">AIエージェント連携に穴、記憶汚染で不正送金を予約</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">攻撃メールを見ていないAIが、なぜ支払いを予約したのか。
+複数AIの連携を検証する「MASRange」の実験。記憶汚染攻撃で、別のエージェントが24回中23回、未登録口座への支払いを予約した。
+#AI #AIエージェント
+（出典: arXiv cs.AI）</pre>
+    <div class="count ">
+      重み 217 / 280（見た目 125字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］エージェント — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E6%94%BB%E6%92%83%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84AI%E3%81%8C%E3%80%81%E3%81%AA%E3%81%9C%E6%94%AF%E6%89%95%E3%81%84%E3%82%92%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%81%AE%E3%81%8B%E3%80%82%0A%E8%A4%87%E6%95%B0AI%E3%81%AE%E9%80%A3%E6%90%BA%E3%82%92%E6%A4%9C%E8%A8%BC%E3%81%99%E3%82%8B%E3%80%8CMASRange%E3%80%8D%E3%81%AE%E5%AE%9F%E9%A8%93%E3%80%82%E8%A8%98%E6%86%B6%E6%B1%9A%E6%9F%93%E6%94%BB%E6%92%83%E3%81%A7%E3%80%81%E5%88%A5%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%8C24%E5%9B%9E%E4%B8%AD23%E5%9B%9E%E3%80%81%E6%9C%AA%E7%99%BB%E9%8C%B2%E5%8F%A3%E5%BA%A7%E3%81%B8%E3%81%AE%E6%94%AF%E6%89%95%E3%81%84%E3%82%92%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%80%82%0A%23AI%20%23AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20arXiv%20cs.AI%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">物語型</span>
+      <span class="tag">MIT Technology Review</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/" target="_blank" rel="noopener">脳インプラントを訓練する新職種「トレーナー」</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Job titles of the future: Neural implant trainer</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">2023年夏の朝、84回に及ぶ訓練の1回目が始まった。
+ALSで発話が難しくなった男性の脳に電極を埋め、話そうとした言葉を画面に表示する。その日の午後には言葉がすぐ表示された。
+#AI #脳インプラント
+（出典: MIT Technology Review）</pre>
+    <div class="count ">
+      重み 217 / 280（見た目 126字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］1回 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］カリフォルニア — この語が本文に見つかりません</div>
+        <div>［固有名詞］デービス — この語が本文に見つかりません</div>
+        <div>［固有名詞］セッション — この語が本文に見つかりません</div>
+        <div>［固有名詞］カーソル — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=2023%E5%B9%B4%E5%A4%8F%E3%81%AE%E6%9C%9D%E3%80%8184%E5%9B%9E%E3%81%AB%E5%8F%8A%E3%81%B6%E8%A8%93%E7%B7%B4%E3%81%AE1%E5%9B%9E%E7%9B%AE%E3%81%8C%E5%A7%8B%E3%81%BE%E3%81%A3%E3%81%9F%E3%80%82%0AALS%E3%81%A7%E7%99%BA%E8%A9%B1%E3%81%8C%E9%9B%A3%E3%81%97%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E7%94%B7%E6%80%A7%E3%81%AE%E8%84%B3%E3%81%AB%E9%9B%BB%E6%A5%B5%E3%82%92%E5%9F%8B%E3%82%81%E3%80%81%E8%A9%B1%E3%81%9D%E3%81%86%E3%81%A8%E3%81%97%E3%81%9F%E8%A8%80%E8%91%89%E3%82%92%E7%94%BB%E9%9D%A2%E3%81%AB%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B%E3%80%82%E3%81%9D%E3%81%AE%E6%97%A5%E3%81%AE%E5%8D%88%E5%BE%8C%E3%81%AB%E3%81%AF%E8%A8%80%E8%91%89%E3%81%8C%E3%81%99%E3%81%90%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%0A%23AI%20%23%E8%84%B3%E3%82%A4%E3%83%B3%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20MIT%20Technology%20Review%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2026-12-31.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">不正な支払いを予約したのは、攻撃メールを一度も見ていないAIでした。
+その回数、24回中23回。今日は「数字の中身」まで読みたい4本です。
+
+1. ① Googleによると、モデルの改ざんや内部関係者の関与、顧客データ・ユーザーデータ・学習データへの不正アクセスの兆候は確認されていません。未公開の次世代モデルへの不正アクセスも確認されていないとのこと。
+ただし、コピーされたコードの具体的な範囲は明らかにされていません。(ITmedia AI+)
+
+2. ② 対象のAIアーティストが6月29日から12月30日に出した新曲は350曲。再生数は合計4400万回で、中央値は約1万5700回、133曲は1万回未満でした。
+100万回を超えたのは9曲で、うち6曲は既存曲のアレンジ版です。(Hacker News)
+
+3. ③ 実験はGPT-4.1とGemini 3.1 Proで、4種類の攻撃を試したもの。記憶汚染（エージェントが共有する記憶に偽の情報を仕込む攻撃）では、狙われたエージェント自身の突破率には表れない、下流での被害が見つかりました。
+通信記録による採点とサービス側の判定は、148回中1回で食い違っています。(arXiv cs.AI)
+
+4. ④ 訓練を担うのはカリフォルニア大学デービス校の15人のチーム。週1回のセッションでデータを集め、精度を上げたり、カーソル操作のような新機能を試したりします。
+最終目標は、博士たちが待機しなくても箱から出してすぐ使える装置。つまり自分たちの仕事をなくすことです。(MIT Technology Review)
+
+今日の4本は、見出しの数字の内訳まで追うと、何が分かっていて何が分かっていないのかが見えてくるニュースでした。
+毎朝4本、AIニュースを出典つきでまとめています。フォローして保存しておくと、あとから読み返せます。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #Google #Gemini #セキュリティ #情報漏洩 #Spotify #AI音楽 #音楽生成AI #AIエージェント #マルチエージェント #MASRange #arXiv #脳インプラント #BrainGate #ALS #ArtificialIntelligence #GenerativeAI #AINews #TechNews</pre>
+  <div class="count">996字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 69.7</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Google、Gemini 4の2モデルでコード流出</div>
+    <div style="color:var(--muted);font-size:.9rem">コードの流出とモデルの重みの流出は別物で、Googleは重みが取得されたかどうかに触れていない。開発・検証環境のアクセス管理がAI企業の弱点になり得ることを示している。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 37.3</span>
+      <span class="tag">興味度 85</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">SpotifyのAIアーティスト、半年で聴取者66%減</div>
+    <div style="color:var(--muted);font-size:.9rem">チャート入りで注目されたAI音楽だが、聴き続ける人は急減している。既存曲のAIカバーは20%減にとどまっており、無名の架空アーティストの新曲は定着しにくいことがうかがえる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 19.3</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AIエージェント連携に穴、記憶汚染で不正送金を予約</div>
+    <div style="color:var(--muted);font-size:.9rem">複数のAIエージェントが連携する仕組みでは、攻撃を直接受けていないエージェントが被害を実行してしまう。個々のエージェントの突破率だけを測る評価では、こうした連鎖的な被害を見落とす。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 40.9</span>
+      <span class="tag">興味度 68</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">脳インプラントを訓練する新職種「トレーナー」</div>
+    <div style="color:var(--muted);font-size:.9rem">脳に埋めた電極から話そうとした言葉を読み取る技術は、毎週の訓練でデコーダーを調整する研究者が支えている。本人たちは、その仕事が要らなくなる「箱から出してすぐ使える装置」を最終目標にしている。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
