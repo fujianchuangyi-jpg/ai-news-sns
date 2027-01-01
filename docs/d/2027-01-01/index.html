@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2027-01-01 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2027-01-01　生成 01/01 12:51</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">事件</span>
+      <span class="tag">物語型</span>
+      <span class="tag">ASCII.jp</span>
+    </div>
+    <div class="headline">
+      <a href="https://ascii.jp/elem/000/004/465/4465256/?rss" target="_blank" rel="noopener">Google、Gemini 4のコード窃取被害を発表</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: GoogleのAI「Gemini」のコードが盗まれた 何がどこまで流出したのか</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">12月24日と25日、Googleのテスト環境が攻撃された。
+Gemini 4 HydrogenとCarbonのコードが窃取。従業員の認証情報に関する脆弱性が悪用された。重みまで盗まれたかは不明。
+#AI #Gemini
+（出典: ASCII.jp）</pre>
+    <div class="count ">
+      重み 191 / 280（見た目 122字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］ASCII — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=12%E6%9C%8824%E6%97%A5%E3%81%A825%E6%97%A5%E3%80%81Google%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83%E3%81%8C%E6%94%BB%E6%92%83%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%0AGemini%204%20Hydrogen%E3%81%A8Carbon%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E7%AA%83%E5%8F%96%E3%80%82%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E8%AA%8D%E8%A8%BC%E6%83%85%E5%A0%B1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E6%82%AA%E7%94%A8%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%E9%87%8D%E3%81%BF%E3%81%BE%E3%81%A7%E7%9B%97%E3%81%BE%E3%82%8C%E3%81%9F%E3%81%8B%E3%81%AF%E4%B8%8D%E6%98%8E%E3%80%82%0A%23AI%20%23Gemini%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20ASCII.jp%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">新モデル</span>
+      <span class="tag">数字型</span>
+      <span class="tag">CNET Japan</span>
+    </div>
+    <div class="headline">
+      <a href="https://japan.cnet.com/article/35257182/" target="_blank" rel="noopener">SpaceXSI、最新AI「Grok 5」ベータ版を発表</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: SpaceXSI、最新AI「Grok 5」発表　テスラの開発試験でAstraやFable超え</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">85.3％。Grok 5がテスラ開発を想定した自社試験でFable 5.2の82.2％、Astraの82.0％を上回った。
+一方、Artificial Analysisの総合指標は60で、Astraの61に届かず。
+#AI #Grok5
+（出典: CNET Japan）</pre>
+    <div class="count ">
+      重み 185 / 280（見た目 132字）    </div>
+
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=85.3%EF%BC%85%E3%80%82Grok%205%E3%81%8C%E3%83%86%E3%82%B9%E3%83%A9%E9%96%8B%E7%99%BA%E3%82%92%E6%83%B3%E5%AE%9A%E3%81%97%E3%81%9F%E8%87%AA%E7%A4%BE%E8%A9%A6%E9%A8%93%E3%81%A7Fable%205.2%E3%81%AE82.2%EF%BC%85%E3%80%81Astra%E3%81%AE82.0%EF%BC%85%E3%82%92%E4%B8%8A%E5%9B%9E%E3%81%A3%E3%81%9F%E3%80%82%0A%E4%B8%80%E6%96%B9%E3%80%81Artificial%20Analysis%E3%81%AE%E7%B7%8F%E5%90%88%E6%8C%87%E6%A8%99%E3%81%AF60%E3%81%A7%E3%80%81Astra%E3%81%AE61%E3%81%AB%E5%B1%8A%E3%81%8B%E3%81%9A%E3%80%82%0A%23AI%20%23Grok5%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20CNET%20Japan%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">規制</span>
+      <span class="tag">対比型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging" target="_blank" rel="noopener">加州、透かしを入れない生成AIの配布を禁止</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: California outlaws free AI tools that won&#39;t tag your pictures</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">対象は月間100万人超のシステムだけ、から個人の無料モデルまでへ。
+カリフォルニア州で1月1日、隠れた印を出力に入れない画像・動画・音声AIの配布を禁じる法律が施行。違反1件5000ドル。
+#AI #AI規制
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 209 / 280（見た目 119字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］100万 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］カリフォルニア — この語が本文に見つかりません</div>
+        <div>［固有名詞］スクリーンショット — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E5%AF%BE%E8%B1%A1%E3%81%AF%E6%9C%88%E9%96%93100%E4%B8%87%E4%BA%BA%E8%B6%85%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A0%E3%81%91%E3%80%81%E3%81%8B%E3%82%89%E5%80%8B%E4%BA%BA%E3%81%AE%E7%84%A1%E6%96%99%E3%83%A2%E3%83%87%E3%83%AB%E3%81%BE%E3%81%A7%E3%81%B8%E3%80%82%0A%E3%82%AB%E3%83%AA%E3%83%95%E3%82%A9%E3%83%AB%E3%83%8B%E3%82%A2%E5%B7%9E%E3%81%A71%E6%9C%881%E6%97%A5%E3%80%81%E9%9A%A0%E3%82%8C%E3%81%9F%E5%8D%B0%E3%82%92%E5%87%BA%E5%8A%9B%E3%81%AB%E5%85%A5%E3%82%8C%E3%81%AA%E3%81%84%E7%94%BB%E5%83%8F%E3%83%BB%E5%8B%95%E7%94%BB%E3%83%BB%E9%9F%B3%E5%A3%B0AI%E3%81%AE%E9%85%8D%E5%B8%83%E3%82%92%E7%A6%81%E3%81%98%E3%82%8B%E6%B3%95%E5%BE%8B%E3%81%8C%E6%96%BD%E8%A1%8C%E3%80%82%E9%81%95%E5%8F%8D1%E4%BB%B65000%E3%83%89%E3%83%AB%E3%80%82%0A%23AI%20%23AI%E8%A6%8F%E5%88%B6%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">業界動向</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank" rel="noopener">Character.aiも破産、2026年のAI墓場リスト</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: The AI graveyard: a running list of projects and startups that didn’t make it</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">評価額1億ドルでの調達から約1年、なぜ終了するのか。
+Anythingは1100万ドルを調達したが、AIアプリ作成ツールを1月4日に停止する。理由は非公表。Character.aiも創業5年で破産申請した。
+#AI #スタートアップ
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 215 / 280（見た目 130字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］1100万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］5年 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］12月 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］ノートアプリ — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E8%A9%95%E4%BE%A1%E9%A1%8D1%E5%84%84%E3%83%89%E3%83%AB%E3%81%A7%E3%81%AE%E8%AA%BF%E9%81%94%E3%81%8B%E3%82%89%E7%B4%841%E5%B9%B4%E3%80%81%E3%81%AA%E3%81%9C%E7%B5%82%E4%BA%86%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%E3%80%82%0AAnything%E3%81%AF1100%E4%B8%87%E3%83%89%E3%83%AB%E3%82%92%E8%AA%BF%E9%81%94%E3%81%97%E3%81%9F%E3%81%8C%E3%80%81AI%E3%82%A2%E3%83%97%E3%83%AA%E4%BD%9C%E6%88%90%E3%83%84%E3%83%BC%E3%83%AB%E3%82%921%E6%9C%884%E6%97%A5%E3%81%AB%E5%81%9C%E6%AD%A2%E3%81%99%E3%82%8B%E3%80%82%E7%90%86%E7%94%B1%E3%81%AF%E9%9D%9E%E5%85%AC%E8%A1%A8%E3%80%82Character.ai%E3%82%82%E5%89%B5%E6%A5%AD5%E5%B9%B4%E3%81%A7%E7%A0%B4%E7%94%A3%E7%94%B3%E8%AB%8B%E3%81%97%E3%81%9F%E3%80%82%0A%23AI%20%23%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2027-01-01.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">Gemini 4のコードが盗まれ、重みまで流出したかはまだ分かっていません。
+新モデル、新しい規制、相次ぐサービス終了。年末年始の4本です。
+
+1. Googleは攻撃者のアクセスをすでに遮断。モデルの改ざんや、ユーザーデータ・学習データへの不正アクセスは確認されていないとしています。
+被害を受けたGemini 4 Carbonは、サイバーセキュリティー分野の能力の高さから、発表当初は提供先が制限されていたモデルです。(ASCII.jp)
+
+2. Grok 5のパラメーター数（モデルの規模を示す値）は1兆8000億。NVIDIA製GPU22万基で、100兆トークンのデータを11日間で学習させたといいます。
+API料金は100万トークン当たり入力2ドル・出力6ドル。ベータ期間中は半額で、利用には申請が必要です。(CNET Japan)
+
+3. 出力に埋め込む情報は、モデル提供者の名前、日時、固有の識別子。匿名や仮名で公開している開発者には厳しい内容です。
+一方で州議会の委員会は、透かし技術は「初期段階」にあり、スクリーンショットで比較的簡単に消せると分析していました。(Hacker News)
+
+4. OpenAI Startup Fundの最初の投資先4社の1つだったノートアプリMemは1月15日に終了。インドのRocketは12月末で閉鎖します。
+S&amp;P Globalの2025年の報告では、企業の42％がAI施策の大半を本番稼働前に断念しています。(TechCrunch)
+
+性能の数字だけでなく、盗難・規制・サービス終了まで並んだ4本でした。
+毎朝4本、AIニュースを日本語でまとめています。あとで読み返せるように保存、見逃さないようにフォローをどうぞ。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #ITニュース #テック #AI活用 #Gemini #Google #Grok #Grok5 #SpaceXSI #サイバーセキュリティ #AI規制 #カリフォルニア #オープンソース #スタートアップ #CharacterAI #ArtificialIntelligence #GenerativeAI #TechNews #AInews #Watermark</pre>
+  <div class="count">955字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 61.3</span>
+      <span class="tag">興味度 80</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Google、Gemini 4のコード窃取被害を発表</div>
+    <div style="color:var(--muted);font-size:.9rem">被害を受けたGemini 4 Carbonは、サイバー分野の能力の高さから提供先が制限されていたモデル。第三者が独自に動かせるようになれば、提供企業による利用制限が及ばなくなる恐れがある。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 64.9</span>
+      <span class="tag">興味度 76</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">SpaceXSI、最新AI「Grok 5」ベータ版を発表</div>
+    <div style="color:var(--muted);font-size:.9rem">首位とされたのはテスラの開発を想定した自社試験で、第三者の総合指標では競合を下回っており、発表の数字は読み分けが必要。入力2ドル・出力6ドルという価格は、性能あたりの費用競争を強める。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 46.9</span>
+      <span class="tag">興味度 80</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">加州、透かしを入れない生成AIの配布を禁止</div>
+    <div style="color:var(--muted);font-size:.9rem">Hugging FaceやGitHubのような配布サイトにも責任が及ぶため、オープンモデルの公開そのものが萎縮する恐れがある。議会自身が透かし技術の未熟さを認めたうえで施行される点も論点になる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 52.9</span>
+      <span class="tag">興味度 72</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Character.aiも破産、2026年のAI墓場リスト</div>
+    <div style="color:var(--muted);font-size:.9rem">著名な投資家が付いたAIスタートアップでも、持続可能な事業を作れずに撤退する例が相次いでいる。利用中のAIサービスが突然終了するリスクを考える材料になる。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
