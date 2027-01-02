@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2027-01-02 の下書き — AIニュース</title>
+<style>
+  :root {
+    --bg: #0e1116; --surface: #161b22; --line: #262d38;
+    --text: #f5f7fa; --muted: #8b95a5; --accent: #3ddc97;
+    --warn: #f4b860; --danger: #e86a6a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding-bottom: 4rem;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem; }
+  header { padding: 1.5rem 0 1rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .date { color: var(--muted); font-size: .9rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5rem 0 1rem; padding-left: .6rem;
+    border-left: 4px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .75rem; }
+  .tag {
+    font-size: .75rem; padding: .15rem .6rem; border-radius: 999px;
+    background: #23303d; color: var(--muted);
+  }
+  .tag.famous { background: #1d3b30; color: var(--accent); }
+  .tag.niche  { background: #3a3020; color: var(--warn); }
+  .headline { font-weight: 700; font-size: 1rem; margin-bottom: .5rem; }
+  .headline a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  img.card-img {
+    width: 100%; border-radius: 8px; display: block; margin: .75rem 0;
+    border: 1px solid var(--line);
+  }
+  pre.body {
+    white-space: pre-wrap; word-break: break-word; background: #0b0e13;
+    border: 1px solid var(--line); border-radius: 8px; padding: .85rem;
+    font-family: inherit; font-size: .95rem; margin: .5rem 0;
+  }
+  .count { font-size: .8rem; color: var(--muted); }
+  .count.over { color: var(--danger); font-weight: 700; }
+  .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .btn {
+    flex: 1 1 auto; min-width: 8rem; text-align: center; cursor: pointer;
+    padding: .7rem .9rem; border-radius: 8px; border: 1px solid var(--line);
+    background: #1f2733; color: var(--text); font-size: .9rem;
+    text-decoration: none; font-family: inherit;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 700; }
+  .btn.copied { background: #1d3b30; border-color: var(--accent); color: var(--accent); }
+  .warn {
+    background: #33260f; border: 1px solid var(--warn); color: #ffd89b;
+    border-radius: 8px; padding: .75rem; margin: .75rem 0; font-size: .88rem;
+  }
+  .warn b { color: var(--warn); }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .75rem 0; }
+  .thumbs a { display: block; }
+  .thumbs img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .thumbs .n { font-size: .7rem; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; text-align: center; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fa; --surface:#fff; --line:#e2e6ec; --text:#111820; --muted:#5d6b7d; }
+    pre.body { background: #f0f2f5; }
+    .btn { background: #eef1f5; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>今日のAIニュース 下書き</h1>
+  <div class="date">2027-01-02　生成 01/02 11:01</div>
+</header>
+
+
+<div class="warn">
+  <b>⚠ ファクト照合で要確認の項目があります。</b>
+  各ニュースの警告を確認してから投稿してください。
+</div>
+
+<h2>X（4投稿）</h2>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">研究</span>
+      <span class="tag">断言型</span>
+      <span class="tag">TechCrunch</span>
+    </div>
+    <div class="headline">
+      <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">OpenAIのAI、リーマン予想を解いたと報道</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: AI is coming up with math that even experts find strange</div>
+    </div>
+
+<img class="card-img" src="x_01.jpg" alt="">
+    <pre class="body" id="x-1">AIが数学最大の未解決問題を解いたと報じられた。
+OpenAIのAIエージェントが「テンソル幾何」と呼ばれる手法でリーマン予想を解いたという。一流の数学者も、この手法をまだ完全には理解できていないと話す。
+#AI #OpenAI
+（出典: TechCrunch）</pre>
+    <div class="count ">
+      重み 226 / 280（見た目 128字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］エージェント — この語が本文に見つかりません</div>
+        <div>［固有名詞］テンソル — この語が本文に見つかりません</div>
+        <div>［固有名詞］リーマン — この語が本文に見つかりません</div>
+        <div>［固有名詞］コンピューターチップ — この語が本文に見つかりません</div>
+        <div>［固有名詞］TechCrunch — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-1">本文をコピー</button>
+<a class="btn" href="x_01.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=AI%E3%81%8C%E6%95%B0%E5%AD%A6%E6%9C%80%E5%A4%A7%E3%81%AE%E6%9C%AA%E8%A7%A3%E6%B1%BA%E5%95%8F%E9%A1%8C%E3%82%92%E8%A7%A3%E3%81%84%E3%81%9F%E3%81%A8%E5%A0%B1%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E3%80%82%0AOpenAI%E3%81%AEAI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%8C%E3%80%8C%E3%83%86%E3%83%B3%E3%82%BD%E3%83%AB%E5%B9%BE%E4%BD%95%E3%80%8D%E3%81%A8%E5%91%BC%E3%81%B0%E3%82%8C%E3%82%8B%E6%89%8B%E6%B3%95%E3%81%A7%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3%E4%BA%88%E6%83%B3%E3%82%92%E8%A7%A3%E3%81%84%E3%81%9F%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%E4%B8%80%E6%B5%81%E3%81%AE%E6%95%B0%E5%AD%A6%E8%80%85%E3%82%82%E3%80%81%E3%81%93%E3%81%AE%E6%89%8B%E6%B3%95%E3%82%92%E3%81%BE%E3%81%A0%E5%AE%8C%E5%85%A8%E3%81%AB%E3%81%AF%E7%90%86%E8%A7%A3%E3%81%A7%E3%81%8D%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%A8%E8%A9%B1%E3%81%99%E3%80%82%0A%23AI%20%23OpenAI%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20TechCrunch%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">事件</span>
+      <span class="tag">数字型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" target="_blank" rel="noopener">Google、子ども向けGeminiで10億ドルの代償</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Google treated consent as a &#39;speed bump&#39; in the AI race – a $1B miscalculation</div>
+    </div>
+
+<img class="card-img" src="x_02.jpg" alt="">
+    <pre class="body" id="x-2">初期設定をオフにしたら、99%がオフのまま。
+Googleは13歳未満向けGeminiで保護者や学校の同意を省いたとしてFTCに訴えられ和解。10億ドルの誤算と報じられた。社員は同意を「スピードバンプ」と呼んでいた。
+#AI #Gemini
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 227 / 280（見た目 135字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］10億 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］6月 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］100万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］4分 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］12月 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］スピードバンプ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-2">本文をコピー</button>
+<a class="btn" href="x_02.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%82%92%E3%82%AA%E3%83%95%E3%81%AB%E3%81%97%E3%81%9F%E3%82%89%E3%80%8199%25%E3%81%8C%E3%82%AA%E3%83%95%E3%81%AE%E3%81%BE%E3%81%BE%E3%80%82%0AGoogle%E3%81%AF13%E6%AD%B3%E6%9C%AA%E6%BA%80%E5%90%91%E3%81%91Gemini%E3%81%A7%E4%BF%9D%E8%AD%B7%E8%80%85%E3%82%84%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%90%8C%E6%84%8F%E3%82%92%E7%9C%81%E3%81%84%E3%81%9F%E3%81%A8%E3%81%97%E3%81%A6FTC%E3%81%AB%E8%A8%B4%E3%81%88%E3%82%89%E3%82%8C%E5%92%8C%E8%A7%A3%E3%80%8210%E5%84%84%E3%83%89%E3%83%AB%E3%81%AE%E8%AA%A4%E7%AE%97%E3%81%A8%E5%A0%B1%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E3%80%82%E7%A4%BE%E5%93%A1%E3%81%AF%E5%90%8C%E6%84%8F%E3%82%92%E3%80%8C%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%83%90%E3%83%B3%E3%83%97%E3%80%8D%E3%81%A8%E5%91%BC%E3%82%93%E3%81%A7%E3%81%84%E3%81%9F%E3%80%82%0A%23AI%20%23Gemini%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">事件</span>
+      <span class="tag">疑問型</span>
+      <span class="tag">The Verge</span>
+    </div>
+    <div class="headline">
+      <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">Plaud、録音や要約データへの不正アクセスを公表</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Plaud says a hacker may have accessed your private recordings and conversations</div>
+    </div>
+
+<img class="card-img" src="x_03.jpg" alt="">
+    <pre class="body" id="x-3">Plaudで録音されたことはありますか？
+AI録音機のPlaudが不正アクセスを公表。一部利用者の録音・文字起こし・AI要約がアクセスされた。利用者は300万人超だが、影響人数は非公表。対象者には直接連絡するという。
+#AI #Plaud
+（出典: The Verge）</pre>
+    <div class="count ">
+      重み 229 / 280（見た目 132字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［数値］300万 — この数値の根拠が本文に見つかりません</div>
+        <div>［数値］12月 — この数値の根拠が本文に見つかりません</div>
+        <div>［固有名詞］アクセス — この語が本文に見つかりません</div>
+        <div>［固有名詞］クラウドストレージ — この語が本文に見つかりません</div>
+        <div>［固有名詞］ファイル — この語が本文に見つかりません</div>
+        <div>［固有名詞］Verge — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-3">本文をコピー</button>
+<a class="btn" href="x_03.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=Plaud%E3%81%A7%E9%8C%B2%E9%9F%B3%E3%81%95%E3%82%8C%E3%81%9F%E3%81%93%E3%81%A8%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F%0AAI%E9%8C%B2%E9%9F%B3%E6%A9%9F%E3%81%AEPlaud%E3%81%8C%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%92%E5%85%AC%E8%A1%A8%E3%80%82%E4%B8%80%E9%83%A8%E5%88%A9%E7%94%A8%E8%80%85%E3%81%AE%E9%8C%B2%E9%9F%B3%E3%83%BB%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E3%83%BBAI%E8%A6%81%E7%B4%84%E3%81%8C%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82%E5%88%A9%E7%94%A8%E8%80%85%E3%81%AF300%E4%B8%87%E4%BA%BA%E8%B6%85%E3%81%A0%E3%81%8C%E3%80%81%E5%BD%B1%E9%9F%BF%E4%BA%BA%E6%95%B0%E3%81%AF%E9%9D%9E%E5%85%AC%E8%A1%A8%E3%80%82%E5%AF%BE%E8%B1%A1%E8%80%85%E3%81%AB%E3%81%AF%E7%9B%B4%E6%8E%A5%E9%80%A3%E7%B5%A1%E3%81%99%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E3%80%82%0A%23AI%20%23Plaud%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20The%20Verge%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">研究</span>
+      <span class="tag">対比型</span>
+      <span class="tag">Hacker News</span>
+    </div>
+    <div class="headline">
+      <a href="https://arxiv.org/abs/2612.49265" target="_blank" rel="noopener">AI不使用の音声検出、わずか18KiBのCで実現</a>
+      <div class="t" style="color:var(--muted);font-size:.82rem">原題: Detecting speech without AI in just 18 KiB of C</div>
+    </div>
+
+<img class="card-img" src="x_04.jpg" alt="">
+    <pre class="body" id="x-4">中身の見えないニューラルネットか、読める1,532行のCか。
+人の声を検出する「code-vad」の論文が公開。サイズはSilero v5の重みの0.79%。一部指標で同等だが、実環境ではニューラル型がまだ優位と認める。
+#AI #音声検出
+（出典: Hacker News）</pre>
+    <div class="count ">
+      重み 227 / 280（見た目 135字）    </div>
+
+    <div class="warn">
+      <b>要確認:</b>
+        <div>［固有名詞］ニューラルネット — この語が本文に見つかりません</div>
+        <div>［固有名詞］ニューラル — この語が本文に見つかりません</div>
+        <div>［固有名詞］パラメータ — この語が本文に見つかりません</div>
+        <div>［固有名詞］Hacker — この語が本文に見つかりません</div>
+        <div>［固有名詞］News — この語が本文に見つかりません</div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" data-copy="x-4">本文をコピー</button>
+<a class="btn" href="x_04.jpg" download>画像を保存</a>      <a class="btn" href="https://x.com/intent/post?text=%E4%B8%AD%E8%BA%AB%E3%81%AE%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E3%83%8D%E3%83%83%E3%83%88%E3%81%8B%E3%80%81%E8%AA%AD%E3%82%81%E3%82%8B1%2C532%E8%A1%8C%E3%81%AEC%E3%81%8B%E3%80%82%0A%E4%BA%BA%E3%81%AE%E5%A3%B0%E3%82%92%E6%A4%9C%E5%87%BA%E3%81%99%E3%82%8B%E3%80%8Ccode-vad%E3%80%8D%E3%81%AE%E8%AB%96%E6%96%87%E3%81%8C%E5%85%AC%E9%96%8B%E3%80%82%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%AFSilero%20v5%E3%81%AE%E9%87%8D%E3%81%BF%E3%81%AE0.79%25%E3%80%82%E4%B8%80%E9%83%A8%E6%8C%87%E6%A8%99%E3%81%A7%E5%90%8C%E7%AD%89%E3%81%A0%E3%81%8C%E3%80%81%E5%AE%9F%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AF%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9%E3%83%AB%E5%9E%8B%E3%81%8C%E3%81%BE%E3%81%A0%E5%84%AA%E4%BD%8D%E3%81%A8%E8%AA%8D%E3%82%81%E3%82%8B%E3%80%82%0A%23AI%20%23%E9%9F%B3%E5%A3%B0%E6%A4%9C%E5%87%BA%0A%EF%BC%88%E5%87%BA%E5%85%B8%3A%20Hacker%20News%EF%BC%89"
+         target="_blank" rel="noopener">Xの投稿画面を開く</a>
+    </div>
+  </div>
+
+<h2>Instagram（カルーセル 6枚）</h2>
+<div class="card">
+  <div class="thumbs">
+    <div>
+      <a href="ig_01_cover.jpg" download><img src="ig_01_cover.jpg" alt="1枚目"></a>
+      <div class="n">1. 表紙</div>
+    </div>
+    <div>
+      <a href="ig_02_news.jpg" download><img src="ig_02_news.jpg" alt="2枚目"></a>
+      <div class="n">2. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_03_news.jpg" download><img src="ig_03_news.jpg" alt="3枚目"></a>
+      <div class="n">3. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_04_news.jpg" download><img src="ig_04_news.jpg" alt="4枚目"></a>
+      <div class="n">4. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_05_news.jpg" download><img src="ig_05_news.jpg" alt="5枚目"></a>
+      <div class="n">5. ニュース</div>
+    </div>
+    <div>
+      <a href="ig_06_cta.jpg" download><img src="ig_06_cta.jpg" alt="6枚目"></a>
+      <div class="n">6. CTA</div>
+    </div>
+  </div>
+  <div class="actions">
+<a class="btn" href="instagram_2027-01-02.zip" download>6枚まとめてダウンロード</a>  </div>
+
+  <pre class="body" id="ig-caption">AIがリーマン予想を解いたという報道から、ニューラルネットを使わない18KiBのコードまで。
+今日はAIの「できること」と「その代償」が並んだ4本です。
+
+1. 手法の出発点は、コンピューターチップ内の論理回路に関する問題でした。同じ技法を代数の大きな問題、そしてリーマン予想へと応用したといいます。
+Anthropicの研究者が3週間前に別ルートの証明を発表しており、功績をめぐる応酬も起きています。(TechCrunch)
+
+2. 2025年6月、Googleは学校管理者100万人に「生徒が初期設定でGeminiと話せるようになる」と通知。FTCによると、読んだのは約4分の1でした。
+FTCは13歳未満の子どもの個人データを同意なく集めたと主張し、12月16日に訴状と和解合意を提出。Google側は、訴状の引用は恣意的だと反論しています。(Hacker News)
+
+3. Plaudが異変を検知したのは12月15日。AWSのクラウドストレージへの不正アクセスは遮断済みで、法執行機関にも通報したとしています。
+対象の利用者には90日分のサービスを無料で提供。ただし、侵入されていた期間や影響を受けたファイル数は明かされていません。(The Verge)
+
+4. code-vadは、音声の中から人が話している区間を見つける技術(VAD)の実装です。学習で得たパラメータは857個、わずか1.29KiB。1コアで実時間の801倍の速さで動きます。
+歌声での誤検出はSilero v5より2.7倍少ない一方、実環境のAUCは0.850対0.902でニューラル型が上回ります。(Hacker News)
+
+AIが何をできるかだけでなく、どう届けられ、どう守られているかも見えた4本でした。
+毎朝4本、AIニュースを要点だけにまとめています。フォローと保存で、あとから読み返せます。
+
+#AI #生成AI #人工知能 #テクノロジー #AIニュース #ITニュース #テック #OpenAI #Google #Gemini #Anthropic #Claude #数学 #リーマン予想 #Plaud #情報漏洩 #プライバシー #音声検出 #AIエージェント #FTC #ArtificialIntelligence #AINews #TechNews #MachineLearning</pre>
+  <div class="count">995字（Instagram上限 2,200字）</div>
+  <div class="actions">
+    <button class="btn primary" data-copy="ig-caption">キャプションをコピー</button>
+  </div>
+</div>
+
+<h2>この日の選定理由</h2>
+<div class="card">
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 69.7</span>
+      <span class="tag">興味度 90</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">OpenAIのAI、リーマン予想を解いたと報道</div>
+    <div style="color:var(--muted);font-size:.9rem">AIが既存知識の再生ではなく、一流の数学者にも理解しきれない新しい理論を作り始めた可能性を示す。Anthropicの研究者が3週間前に別の証明を発表しており、功績をめぐる競争も起きている。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag famous">有名</span>
+      <span class="tag">知名度 61.3</span>
+      <span class="tag">興味度 82</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Google、子ども向けGeminiで10億ドルの代償</div>
+    <div style="color:var(--muted);font-size:.9rem">利用拡大のために保護者や学校の同意を「スピードバンプ」扱いした内部事情がFTCの訴状で明らかになった。初期設定がAIの普及をどれほど左右するかを数字で示している。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 52.9</span>
+      <span class="tag">興味度 70</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">Plaud、録音や要約データへの不正アクセスを公表</div>
+    <div style="color:var(--muted);font-size:.9rem">AI録音デバイスは利用者だけでなく、録音された側の会話も流出しうる。影響人数や侵入期間が明かされておらず、常時録音型AI製品のリスクを示す事例となる。</div>
+  </div>
+  <div style="margin-bottom:1rem">
+    <div class="meta">
+      <span class="tag niche">ニッチ</span>
+      <span class="tag">知名度 31.2</span>
+      <span class="tag">興味度 68</span>
+      <span class="tag">1社が報道</span>
+    </div>
+    <div class="headline">AI不使用の音声検出、わずか18KiBのCで実現</div>
+    <div style="color:var(--muted);font-size:.9rem">ニューラルネットなしでも、中身を読める小さなコードが一部指標で主流モデルに並べることを示した。一方で実環境ではニューラルモデルがまだ優位だと論文自身が認めている。</div>
+  </div>
+</div>
+
+<footer>
+  投稿したらこのページは用済みです。実績は翌日 analytics が自動収集します。
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var el = document.getElementById(btn.dataset.copy);
+    var text = el.innerText;
+    var done = function () {
+      var original = btn.textContent;
+      btn.textContent = 'コピーしました';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    };
+    // navigator.clipboard は HTTPS か localhost でしか使えないため、
+    // file:// で開いたときのために execCommand へ退避する
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+});
+</script>
+</body>
+</html>
